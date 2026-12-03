@@ -1,61 +1,27 @@
+# Quick Note Application
 
-# Quick Note Application 📝
+A simple note-taking web application built using HTML, CSS, JavaScript, Node.js, Express, and MySQL.
 
-A simple and user-friendly Quick Note Application to create, view, edit and delete notes.
-
-## 🚀 Features
-- Add new notes
-- View all saved notes
-- Edit existing notes
+## Features
+- Add notes
+- View saved notes
+- Edit notes
 - Delete notes
-- Store notes in MySQL database
-- Responsive user interface
 
-## 🛠️ Technologies Used
-
-**Frontend:**
+## Technologies Used
 - HTML
 - CSS
 - JavaScript
-
-**Backend:**
 - Node.js
 - Express.js
-
-**Database:**
 - MySQL
 
-## 📁 Project Structure
+## Project Structure
+- backend/
+- frontend/
+- package.json
+- .gitignore
 
-quick-note-app/
-│
-├── backend/
-│   ├── db.js
-│   └── server.js
-│
-├── frontend/
-│   ├── index.html
-│   ├── style.css
-│   └── script.js
-│
-├── package.json
-└── .gitignore
+## Author
+Aathila Thakshin
 
-## ⚙️ How to Run
-
-1. Install Node.js and MySQL.
-2. Install project dependencies:
-
-   npm install
-
-3. Create the MySQL database and notes table.
-4. Configure your MySQL connection in backend/db.js.
-5. Start the server:
-
-   npm run dev
-
-6. Open frontend/index.html using Live Server.
-
-## 👩‍💻 Project Purpose
-
-This project was developed to practice frontend development, backend APIs and database connectivity.
